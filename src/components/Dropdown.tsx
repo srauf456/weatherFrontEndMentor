@@ -8,8 +8,7 @@ import type { Units } from '../types/units';
   onUpdateUnits: React.Dispatch<React.SetStateAction<Units>>;
 } 
 
-function Dropdown({ units, onUpdateUnits } : DropdownProps) {
-  
+const Dropdown: React.FC<DropdownProps> = ({ onUpdateUnits }) => {
   
 const handleUnits = (type: string, value: string) => {
   onUpdateUnits((prev) => {

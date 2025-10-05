@@ -1,19 +1,9 @@
 import logo from '../assets/images/logo.svg';
 import Dropdown from './Dropdown';
+import type { Units } from '../types/units';
 
-type Units = {
-  system: string;
-  temperature: string;
-  wind: string;
-  precipitation: string;
-};
 interface HeaderProps {
-  units: {
-    system: string;
-    temperature: string;
-    wind: string;
-    precipitation: string;
-  };
+  units: Units;
    onUpdateUnits: React.Dispatch<React.SetStateAction<Units>>;
 }
 const Header: React.FC<HeaderProps> = ({units, onUpdateUnits}) => {
